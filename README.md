@@ -111,7 +111,7 @@ python-hangman-game/
 **Ashraf Hossain**
 
 - 🎓 B.Sc. in Computer Science & Engineering
-- 💻 Python Learner 
+- 💻 Python Learner | Machine Learning Enthusiast
 
 ---
 
